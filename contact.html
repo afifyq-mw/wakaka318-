@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Wakaka for catering and franchise enquiries.">
+    <title>Contact Us | Wakaka Malaysia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact-page.css">
+</head>
+
+<body>
+    <!-- HEADER: follows the existing Wakaka website navigation -->
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="logo.png" alt="Wakaka logo" height="45">
+            </a>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="outlets.html">Outlets</a>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <p class="contact-eyebrow">LET'S KEEP IN TOUCH</p>
+            <h1>Have an Enquiry?</h1>
+            <p>We would love to hear from you. Contact the Wakaka team for catering
+               arrangements or franchise opportunities.</p>
+        </section>
+
+        <section class="contact-layout" aria-labelledby="enquiry-heading">
+            <div class="contact-intro">
+                <p class="contact-eyebrow">WAKAKA CUSTOMER ENQUIRIES</p>
+                <h2 id="enquiry-heading">Let's make something good happen.</h2>
+                <p>
+                    Whether you are planning an event or interested in becoming
+                    a franchise partner, send us your enquiry using the form.
+                    Please provide clear details so the relevant team can understand
+                    your request.
+                </p>
+
+                <article class="enquiry-note">
+                    <h3>Catering Enquiries</h3>
+                    <p>For event, celebration or group-order catering requests.</p>
+                </article>
+
+                <article class="enquiry-note">
+                    <h3>Franchise Enquiries</h3>
+                    <p>For those interested in learning more about Wakaka franchise opportunities.</p>
+                </article>
+            </div>
+
+            <div class="form-card">
+                <h2>Enquiry Form</h2>
+                <p class="form-description">Please complete all required fields.</p>
+
+                <form id="enquiry-form">
+                    <div class="form-group">
+                        <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                        <input
+                            type="text"
+                            id="full-name"
+                            name="full-name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            minlength="2"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="e.g. 0123456789"
+                            autocomplete="tel"
+                            pattern="[0-9+()\-\s]{7,20}"
+                            title="Enter a valid phone number using 7 to 20 digits or phone symbols."
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="enquiry-type">Enquiry Type <span aria-hidden="true">*</span></label>
+                        <select id="enquiry-type" name="enquiry-type" required>
+                            <option value="" selected disabled>Choose an enquiry type</option>
+                            <option value="catering">Catering Enquiry</option>
+                            <option value="franchise">Franchise Enquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message <span aria-hidden="true">*</span></label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Tell us more about your enquiry..."
+                            minlength="10"
+                            required></textarea>
+                    </div>
+
+                    <p class="required-note">* Required fields</p>
+
+                    <button type="submit" class="contact-submit">Submit Enquiry</button>
+
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+                    <p class="form-disclaimer">
+                        <strong>Notice:</strong> This is a demonstration enquiry form.
+                        It performs front-end validation only. As this website is hosted
+                        on GitHub Pages without a connected form-processing service,
+                        your details will not be sent or stored.
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>WAKAKA<span>!</span></h2>
+        <p>Good Food. Good Mood. A Happier Everyday.</p>
+        <p>© 2026 Wakaka! All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Demonstrates successful front-end validation without sending data.
+        const enquiryForm = document.getElementById("enquiry-form");
+        const formStatus = document.getElementById("form-status");
+
+        enquiryForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            formStatus.textContent =
+                "Your form has passed the front-end validation demo. No information has been sent.";
+        });
+    </script>
+</body>
+</html>
