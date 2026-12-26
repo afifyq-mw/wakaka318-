@@ -13,7 +13,8 @@ html {
 body {
     font-family: Georgia, serif;
     background-color: #eefaee;
-    color:  #014116;
+    color: #014116;
+    overflow-x: hidden;
 }
 
 a {
@@ -24,23 +25,23 @@ a {
 /* HEADER */
 
 header {
-    font-family: "Montserrat", Sans-serif;
-    position: sticky;   
-    top: 0;             
-    z-index: 1000;      
-    background-color: #0f4c2e; 
+    font-family: "Montserrat", sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #0f4c2e;
     display: flex;
-    justify-content: center;  
+    justify-content: center;
     gap: 40px;
     align-items: center;
-    padding: 12px 8%;  
+    padding: 12px 8%;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .logo {
     font-size: 25px;
     font-weight: bold;
-    color:  #174d35;
+    color: #174d35;
     letter-spacing: 2px;
 }
 
@@ -49,23 +50,28 @@ header {
     width: auto;
     display: block;
     transform: scale(2.0);
-   
 }
 
 .logo span {
     color: #f5ca48;
 }
 
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
 nav a {
-    color: #FFF9E6;          
-    text-decoration: none;    
-    font-family: 'Poppins',Arial, sans-serif;
+    color: #FFF9E6;
+    text-decoration: none;
+    font-family: 'Poppins', Arial, sans-serif;
     font-size: 20px;
     font-weight: 500;
-    margin-left: 28px;        
-    letter-spacing: 0.5px;     
+    margin-left: 28px;
+    letter-spacing: 0.5px;
     transition: color 0.3s ease;
-   
 }
 
 nav a:hover {
@@ -77,12 +83,7 @@ nav a:hover {
 
 .hero {
     background-color: #a59d89;
-    padding: 80px 10%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 550px;
-    background-image: url(background.jpg);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(background.jpg);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -90,10 +91,7 @@ nav a:hover {
     display: flex;
     align-items: center;
     padding: 0 10%;
-    color: #FFFFFF;  
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(background.jpg) ;
-    
-
+    color: #FFFFFF;
 }
 
 .hero-content {
@@ -119,118 +117,115 @@ nav a:hover {
 }
 
 
-/* TOP PICK */ 
+/* TOP PICK */
 
 .items {
-    
-   background-image:url(pic.png);
-    background-size: 100% auto;        
-    background-position: center; 
+    background-image: url(pic.png);
+    background-size: cover;
+    background-position: center;
     background-repeat: no-repeat;
     min-height: 85vh;
-
-    
+    padding: 0 20px 40px;
 }
 
 .uppercase {
-  font-family: 'Poppins', Arial, sans-serif; 
-  font-size: 36px;
-  font-weight: 800;
-  color: #174d35;              
-  letter-spacing: 2px;         
-  text-transform: uppercase;
-  text-align: center;
-  margin-bottom: 40px;
-  position: relative;
-  padding-top: 90px;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    color: #174d35;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 40px;
+    position: relative;
+    padding-top: 90px;
 }
 
 .uppercase::after {
-  content: "";
-  display: block;
-  width: 80px;
-  height: 4px;
-  background-color: #d4a373;  
-  margin: 10px auto 0;
-  border-radius: 2px;
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #d4a373;
+    margin: 10px auto 0;
+    border-radius: 2px;
 }
-
 
 .card {
- display: flex; 
- justify-content: center;
- gap: 24px;
- flex-wrap: wrap;
- 
-
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
 }
-.picks {
-width: 280px;     
-text-align: left;
-display: flex;
-flex-direction: column;
 
+.picks {
+    width: 280px;
+    max-width: 100%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .picks h3 {
-font-size: 24px;
-margin-bottom: 8px;
-text-decoration-line: underline;
-text-align: center;
+    font-size: 24px;
+    margin-bottom: 8px;
+    text-decoration-line: underline;
+    text-align: center;
 }
 
 .picks p {
-font-size: 14px;
-color: #555;
-margin-bottom: 12px;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 12px;
+    text-align: center;
 }
 
 .btn {
-    
-  display: block;
+    display: block;
     width: fit-content;
-    margin: auto; 
-    background-color: #174d35; 
+    margin: auto;
+    background-color: #174d35;
     color: #f4f7f5;
     padding: 15px 22px;
     border-radius: 30px;
     font-size: 14px;
     font-weight: bold;
-    text-align: center;  
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
+
 .btn:hover {
-  background-color: #257350;   
-  transform: scale(1.05);
+    background-color: #257350;
+    transform: scale(1.05);
 }
 
 .picks img {
-width: 100%;     
-height: 280px;    
-object-fit: cover;  
-border-radius: 20px;
-margin-top: 30px;
-width: 240px;
-background: #ffffff;        
-border-radius: 20px;
-padding: 15px;
-box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); 
-transition: transform 0.3s ease, box-shadow 0.3s ease;
-text-align: center;
+    width: 240px;
+    max-width: 100%;
+    height: 280px;
+    object-fit: cover;
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
 }
 
 .picks img:hover {
-  transform: translateY(-8px); 
-  box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
-  background-color: #f7d474;   
-  transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
+    background-color: #f7d474;
+    transform: translateY(-8px) scale(1.05);
 }
 
 .btn-atas {
     display: block;
     width: fit-content;
     text-align: center;
-    margin: 30px auto; 
-    background-color: #174d35; 
+    margin: 30px auto;
+    background-color: #174d35;
     color: #f4f7f5;
     padding: 15px 22px;
     border-radius: 30px;
@@ -238,7 +233,8 @@ text-align: center;
     font-weight: bold;
 }
 
-/*about us*/
+
+/* ABOUT US */
 
 .about {
     padding: 70px 12%;
@@ -259,6 +255,7 @@ text-align: center;
     line-height: 1.8;
     margin-bottom: 25px;
 }
+
 .circle {
     display: inline-block;
     background-color: #ffffff;
@@ -267,17 +264,14 @@ text-align: center;
     border-radius: 30px;
     font-weight: bold;
     font-size: 13px;
-
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
 .circle:hover {
-  transform: translateY(-8px); 
-  box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
-  background-color: #f7d474;   
-  transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
+    background-color: #f7d474;
+    transform: translateY(-4px) scale(1.05);
 }
-
-
-
 
 
 /* OUTLETS SECTION */
@@ -300,6 +294,7 @@ text-align: center;
     line-height: 1.8;
     margin-bottom: 25px;
 }
+
 .main-btn {
     display: inline-block;
     background-color: #014116;
@@ -308,13 +303,14 @@ text-align: center;
     border-radius: 30px;
     font-weight: bold;
     font-size: 13px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .main-btn:hover {
-   transform: translateY(-8px); 
-  box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
-  background-color: #f7d474;   
-  transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
+    background-color: #f7d474;
+    color: #014116;
+    transform: translateY(-4px) scale(1.05);
 }
 
 
@@ -339,6 +335,7 @@ text-align: center;
     line-height: 1.8;
     margin-bottom: 25px;
 }
+
 .cream-btn {
     display: inline-block;
     background-color: #ffffff;
@@ -347,13 +344,13 @@ text-align: center;
     border-radius: 30px;
     font-weight: bold;
     font-size: 13px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.cream-btn:hover{
-    transform: translateY(-8px); 
-    box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
-    background-color: #f7d474;   
-    transform: scale(1.05);
 
+.cream-btn:hover {
+    box-shadow: 0 12px 28px rgba(23, 77, 53, 0.2);
+    background-color: #f7d474;
+    transform: translateY(-4px) scale(1.05);
 }
 
 
@@ -383,3 +380,67 @@ footer p {
 }
 
 
+/* RESPONSIVE UNTUK TELEFON & TABLET */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        transform: scale(1.2);
+    }
+
+    nav {
+        gap: 12px 16px;
+    }
+
+    nav a {
+        font-size: 15px;
+        margin-left: 0;
+    }
+
+    .hero {
+        min-height: 60vh;
+        padding: 40px 6%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .uppercase {
+        font-size: 24px;
+        padding-top: 50px;
+        margin-bottom: 30px;
+    }
+
+    .picks {
+        width: 100%;
+    }
+
+    .picks img {
+        width: 100%;
+        max-width: 280px;
+        height: 250px;
+    }
+
+    .about,
+    .outlets,
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 50px 8%;
+        text-align: center;
+    }
+
+    .about h2,
+    .outlets h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+}
